@@ -11,7 +11,7 @@ For module development follow the following structure:
 
 To create a new module here are the steps:
 
-1. Create a new Android project without Activities
+1. Create a new Android project with No Activity
 2. Insert the following functions in the build.gradle (Module: app) file and rename "$MODULE_NAME" for the name of your module
 
 `
@@ -49,4 +49,4 @@ repositories {
    4.2. Add your module to the file `<Module name="$NAME_TO_DISPLAY_ON_THE_MENU" path="$COMPLETE_PATH_TO_INIT_MODULE_CLASS" nfctype="$NFC_TYPE"/>`
 (example: `<Module name="ISEP" path="pt.visionware.nfcfriendly.ISEP" nfctype="MifareClassic"/>`)
 
-7. Have fun! If there are any doubts please check the example module (ISEP) or contact me 1121588@isep.ipp.pt
+7. Good luck! If there are any doubts please check the example module (ISEP) or contact me 1121588@isep.ipp.pt
